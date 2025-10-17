@@ -1,0 +1,139 @@
+.body {
+
+    background-color: rgb(83, 81, 81);
+}
+
+body {
+    background-color: rgb(83, 81, 81);
+}
+
+.navbar {
+    background-color: rgb(23, 180, 23) !important;
+}
+
+
+.navbar {
+    padding-top: 0.6rem;
+    padding-bottom: 0.6rem;
+}
+
+@media (max-width: 575.98px) {
+    .navbar {
+        padding-top: 0.35rem;
+        padding-bottom: 0.35rem;
+    }
+
+    .navbar-toggler {
+        padding: 0.25rem 0.5rem;
+    }
+}
+
+#navbarNav {
+    color: white;
+}
+
+.presentacion {
+    padding-top: 5%;
+    color: rgb(255, 255, 255);
+    align-items: center;
+    text-align: center;
+    font-family: fantasy;
+    letter-spacing: 1px;
+}
+
+.articulos {
+
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+
+    overflow: visible;
+}
+
+.card-animacion {
+    box-sizing: border-box;
+    min-width: 80%;
+    max-width: 80%;
+    min-height: 150px;
+    max-height: 300px;
+    margin-top: 20%;
+    overflow: visible;
+    margin-left: 10%;
+
+
+}
+
+.tarjetas {
+    margin-top: 10%;
+}
+
+@media (max-width: 600px) {
+
+    .card-animacion {
+        width: 100%;
+        margin-top: 80%;
+        display: flex;
+    }
+}
+
+a.nav-link {
+    font-family: Arial;
+    color: rgb(255, 255, 255);
+}
+
+a.nav-link:hover {
+    color: rgb(255, 255, 0);
+}
+
+
+button.btn {
+    /* Background corrected: white background with blue text */
+    background-color: rgb(255, 255, 255);
+    color: rgb(30, 90, 30);
+    font-family: arial;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button.btn:hover {
+    background-color: rgb(234, 234, 37);
+    color: rgb(0, 0, 0);
+    border: 1px solid rgb(234, 234, 37);
+    border-radius: 10px;
+    transition: 0.2s;
+}
+
+.card-body {
+    background-color: rgb(169, 169, 169);
+
+}
+
+.nombre-pro {
+    color: rgb(0, 0, 0);
+    font-family: fantasy;
+}
+
+.footer-personalizado {
+    padding-top: 20px;
+}
+
+.footer-personalizado,
+.footer-personalizado a,
+.footer-personalizado small {
+    color: #000 !important;
+    text-decoration: none !important;
+}
+
+a.navbar-brand {
+    font-family: sans-serif;
+    color: rgb(0, 255, 255);
+    font-weight: bold;
+    letter-spacing: 1px;
+
+}
+
+a.navbar-brand:hover {
+    color: rgb(0, 255, 255);
+}

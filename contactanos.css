@@ -1,0 +1,312 @@
+a.nav-link {
+    font-family: Arial;
+    color: rgb(255, 255, 255);
+}
+
+a.nav-link:hover {
+    color: rgb(255, 255, 0);
+}
+
+
+.card {
+    box-sizing: border-box;
+    background-color: rgb(169, 169, 169);
+
+    width: calc(100% - 40%);
+    max-width: 1200px;
+    margin: 2rem 20%;
+    border: none;
+    border-radius: 16px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 1.75rem;
+    text-align: center;
+    transition: transform 200ms ease, box-shadow 200ms ease;
+    min-height: 420px;
+}
+
+
+.card>.card-body {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.75rem;
+    padding-left: 0;
+    padding-right: 0;
+    box-sizing: border-box;
+}
+
+
+.contact-wrap {
+    display: flex;
+   
+    align-items: center;
+    
+    justify-content: center;
+    gap: 1rem;
+    width: 100%;
+    max-width: 920px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+.contact-image {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 588px;
+    width: 588px;
+    max-width: 588px;
+}
+
+
+.contact-image img {
+    display: block;
+    width: 588px;
+    height: 468px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+
+.contact-wrap .card {
+    margin: 0;
+    min-height: 320px;
+    flex: 1 1 0;
+    padding: 1.25rem;
+   
+}
+
+
+.contact-wrap .card {
+    max-width: calc(100% - 300px);
+    
+}
+
+
+.contact-wrap .card {
+    width: auto;
+    box-sizing: border-box;
+    flex-basis: auto;
+    min-width: 260px;
+    
+}
+
+
+.contact-wrap .card>.card-body {
+    align-items: stretch;
+    
+    text-align: left;
+   
+    gap: 0.75rem;
+}
+
+
+.contact-wrap .card input[type="email"],
+.contact-wrap .card textarea.form-control {
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+}
+
+
+.contact-wrap .card textarea.form-control {
+    height: 123.2px;
+    max-height: 60vh;
+}
+
+
+.contact-wrap .card .card-title,
+.contact-wrap .card .card-subtitle {
+    text-align: center;
+}
+
+
+@media (max-width: 767.98px) {
+    .contact-wrap {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .contact-image {
+        width: 92%;
+        max-width: none;
+        margin-top: 0.75rem;
+        flex: 0 0 auto;
+    }
+
+    .contact-image img {
+        
+        width: 92%;
+        height: auto;
+        max-width: 420px;
+    }
+
+
+    .card textarea.form-control {
+        width: 92%;
+        max-width: 92%;
+        height: auto;
+    }
+}
+
+
+.card textarea.form-control {
+    width: 504.15px;
+    height: 123.2px;
+    max-width: 100%;
+}
+
+
+.card .btn,
+.card button.btn {
+    background-color: rgb(255, 255, 255);
+    color: rgb(30, 90, 30);
+    font-family: Arial, sans-serif;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background-color 0.18s ease, transform 140ms ease, box-shadow 140ms ease;
+    border: 2px solid #000;
+    /* borde negro redondeado */
+    padding: 0.75rem 1.1rem;
+    
+    font-size: 1rem;
+    transform-origin: center center;
+    will-change: transform;
+}
+
+.card .btn:hover,
+.card button.btn:hover {
+    background-color: rgb(234, 234, 37);
+    color: rgb(0, 0, 0);
+    transform: scale(1.04);
+    
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+
+.card input[type="email"],
+.card textarea.form-control {
+    border: none;
+    box-shadow: none;
+    outline: none;
+    width: 92%;
+    max-width: 820px;
+    
+    padding: 0.85rem 1rem;
+    
+    border-radius: 10px;
+    background-color: rgba(255, 255, 255, 0.95);
+    font-size: 1rem;
+}
+
+
+.card label {
+    font-size: 1.05rem;
+   
+    font-weight: 600;
+    color: rgba(0, 0, 0, 0.85);
+}
+
+.card textarea:focus,
+.card input:focus {
+    outline: none;
+    box-shadow: none;
+}
+
+
+a.navbar-brand {
+    font-family: sans-serif;
+    color: rgb(0, 255, 255);
+    font-weight: bold;
+    letter-spacing: 1px;
+
+}
+
+a.navbar-brand:hover {
+    color: rgb(0, 255, 255);
+}
+
+.footer-personalizado small {
+    color: #000 !important;
+    text-decoration: none !important;
+}
+
+body {
+    background: linear-gradient(to right, rgb(158, 153, 153), rgb(93, 88, 88));
+}
+
+
+@media (max-width: 767.98px) {
+    .card {
+        width: min(92vw, 92%);
+        margin: 1.5rem auto;
+        padding: 1rem;
+        min-height: auto;
+    }
+
+    .card input[type="email"],
+    .card textarea.form-control {
+        max-width: 92%;
+        padding: 0.7rem 0.9rem;
+        font-size: 0.98rem;
+    }
+
+    .card .btn,
+    .card button.btn {
+        padding: 0.7rem 1rem;
+        font-size: 0.98rem;
+    }
+}
+
+
+.footer-personalizado {
+    padding-top: 2rem;
+    margin-top: 2.5rem;
+}
+
+
+.footer-personalizado {
+    text-align: center;
+}
+
+.footer-personalizado a,
+.footer-personalizado a:visited {
+    color: #000;
+    /* enlaces en negro */
+    text-decoration: none;
+    /* sin subrayado */
+}
+
+.footer-personalizado a:hover,
+.footer-personalizado a:focus {
+    color: #000;
+    
+    text-decoration: none;
+}
+
+.footer-personalizado .icons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+}
+
+.footer-personalizado small {
+    display: block;
+    color: #000;
+    text-align: center;
+}
+
+
+.navbar .container-fluid {
+    background-color: rgb(23, 180, 23);
+}
+
+.navbar {
+    background-color: rgb(23, 180, 23) !important;
+}
